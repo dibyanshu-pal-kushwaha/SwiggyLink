@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <defs>
+    <linearGradient id="g-regional" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8F5E9"/>
+      <stop offset="100%" stop-color="#DCEDC8"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#202124" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="400" height="260" fill="url(#g-regional)" rx="16"/>
+  <circle cx="340" cy="40" r="55" fill="#33691E" opacity="0.08"/>
+  <circle cx="50" cy="220" r="70" fill="#33691E" opacity="0.08"/>
+  <g filter="url(#sh)">
+    <circle cx="200" cy="128" r="78" fill="#FFFDFB" stroke="#33691E" stroke-width="3" stroke-opacity="0.2"/>
+    <circle cx="200" cy="128" r="62" fill="#E8F5E9" stroke="#33691E" stroke-width="1.5" stroke-dasharray="4 4" stroke-opacity="0.35"/>
+    <circle cx="180" cy="112" r="20" fill="#33691E" opacity="0.85"/>
+    <circle cx="222" cy="118" r="16" fill="#43A047" opacity="0.8"/>
+    <circle cx="198" cy="148" r="18" fill="#FFB300" opacity="0.85"/>
+    <circle cx="224" cy="144" r="10" fill="#E53935" opacity="0.75"/>
+  </g>
+  <rect x="16" y="16" width="96" height="24" rx="12" fill="#202124" opacity="0.82"/>
+  <text x="64" y="32" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" letter-spacing="1">REGIONAL</text>
+</svg>
